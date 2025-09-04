@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.LeafyMart_Client_V1" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+
+    <style name="BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/light_grey</item>
+        <item name="android:width">@dimen/cardview_default_radius</item>
+        <item name="android:height">@dimen/cardview_default_radius</item>
+        <item name="android:background">@color/light_Green</item>
+    </style>
+
+    <style name="ToolbarTextStyle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>
